@@ -1,0 +1,109 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #15396a;
+  padding: 0.5rem 2rem;
+  /* Remove box-shadow for flat look */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 100;
+}
+
+.nav-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.nav-app-title {
+  color: #FFD600;
+  font-size: 1.2rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.nav-center {
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rem;
+}
+
+.nav-link {
+  color: #fff;
+  font-size: 1.05rem;
+  cursor: pointer;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: border 0.2s, font-weight 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  border-bottom: 2px solid #fff;
+}
+
+.nav-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.nav-btn {
+  background: #FFD600;
+  color: #111;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 1.5rem;
+  margin-right: 3rem;
+  transition: background 0.2s;
+}
+.nav-btn:hover {
+  background: #e6eaf0;
+}
+
+@media (max-width: 900px) {
+  .nav-center {
+    gap: 1.2rem;
+  }
+  .navbar {
+    padding: 0.5rem 0.7rem;
+  }
+  .nav-btn {
+    margin-right: 0.7rem;
+    margin-left: 0.7rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.5rem 0.2rem;
+  }
+  .nav-left, .nav-center, .nav-right {
+    flex: unset;
+    justify-content: center;
+    margin: 0.2rem 0;
+  }
+  .nav-center {
+    gap: 0.7rem;
+  }
+  .nav-btn {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
+body, #root {
+  padding-top: 64px;
+} 

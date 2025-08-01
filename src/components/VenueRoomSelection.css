@@ -1,0 +1,146 @@
+body {
+  background: #090909;
+}
+
+.venue-header {
+  color: #fff;
+  background: #6a1515;
+  padding: 0.5rem 0;
+  border-radius: 6px;
+  margin-bottom: 2rem;
+  margin-top: -8rem;
+  font-size: 1.3rem;
+  text-align: center;
+  letter-spacing: 1px;
+  width: 80%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.venue-rooms {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem 1rem;
+  justify-items: center;
+  align-items: center;
+  width: 95vw;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1300px) {
+  .venue-rooms {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .venue-rooms {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .venue-rooms {
+    grid-template-columns: 1fr;
+  }
+}
+
+.venue-room-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 1.6rem 1.1rem 1.2rem 1.1rem;
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.room-img-placeholder {
+  width: 100%;
+  height: 90px;
+  background: #e3e8f0;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #15396a;
+  font-weight: bold;
+  margin-bottom: 0.7rem;
+}
+
+.room-info {
+  width: 100%;
+  text-align: center;
+}
+
+.room-title {
+  color: #111;
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.room-capacity {
+  color: #555;
+  font-size: 0.95rem;
+  font-weight: normal;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.room-desc {
+  color: #444;
+  font-size: 0.97rem;
+  margin-bottom: 0.3rem;
+}
+
+.room-price {
+  color: #15396a;
+  font-size: 1.05rem;
+  margin-bottom: 0.7rem;
+}
+
+.room-qty-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.qty-btn {
+  background: #15396a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 1rem;
+  height: 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  margin-left: 10px;
+  padding: 2px 8px;
+}
+.qty-btn:hover {
+  background: #15396a;
+  box-shadow: 0 0 8px #15396a;
+}
+
+.room-qty {
+  font-size: 1.1rem;
+  min-width: 1.5rem;
+  display: inline-block;
+  color: #0f1011;
+}
+
+.venue-total {
+  margin-top: 1.5rem;
+  font-size: 1.15rem;
+  color: #25128f;
+  text-align: center;
+  font-weight: bold;
+  width: 100%;
+}
